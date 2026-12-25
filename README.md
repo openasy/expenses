@@ -182,7 +182,7 @@ with a Time token. Time has published no API yet; this is the shape Expenses rea
 Expenses token of the viewer role: approved and paid spending per project, with KDV and by category.
 
 **Payroll** reads `GET /api/v1/payroll?month=` with an Expenses token of the viewer role and marks a batch paid with a
-token of the editor role, as above. Payroll is not built yet; this is Expenses' side of the link.
+token of the editor role, as above.
 
 ## The settings file
 
