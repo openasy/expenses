@@ -14,6 +14,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "roles": {
@@ -42,6 +44,10 @@
     "signinDetail": "İnsanların nasıl giriş yaptığı: parolalar ve OIDC ile kimlik sağlayıcıları.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için anahtarlar; her birinin rolü ve bitiş tarihi var. Payroll editör rolünde, Time izleyici rolünde bir anahtar ister.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca yöneticiler görür",
     "askAnAdmin": "Expenses'in bir yöneticisine sorun.",
     "signOut": "Çıkış yap",

@@ -14,6 +14,8 @@
     "members": "Members",
     "signIn": "Sign-in",
     "apiTokens": "API tokens",
+    "auditLog": "Audit log",
+    "backups": "Backups",
     "account": "Account"
   },
   "roles": {
@@ -42,6 +44,10 @@
     "signinDetail": "How people sign in: passwords, and identity providers with OIDC.",
     "tokens": "API tokens",
     "tokensDetail": "Tokens for scripts and other products, each with a role and an end date. Payroll needs one with the editor role, Time one with the viewer role.",
+    "audit-log": "Audit log",
+    "audit-logDetail": "Who did what, and what was refused.",
+    "backups": "Backups",
+    "backupsDetail": "Copies of this product's database, and how to restore one.",
     "adminsOnly": "Only admins see this",
     "askAnAdmin": "Ask an admin of Expenses.",
     "signOut": "Sign out",
