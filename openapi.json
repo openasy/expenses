@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "OpenAsy Expenses",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Receipts, claims and approvals by the rules expenses.yaml sets, with TCMB rates, KDV, company card statements, reimbursement batches and exports for the accountant. Amounts are whole numbers: a currency's minor units, and kuruş for TRY. Every member sends their own claims and approves what names them; viewers read everything; editors are finance; admins also manage members and tokens.",
     "license": {
       "name": "AGPL-3.0-only",
